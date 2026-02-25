@@ -1,0 +1,147 @@
+/* Background */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.app-wrapper {
+    display: flex;
+    justify-content: center;
+    padding: 40px 15px;
+}
+
+/* Main Container */
+.container {
+    width: 800px;
+    max-width: 100%;
+}
+
+/* Header */
+header {
+    text-align: center;
+    color: white;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+header p {
+    opacity: 0.9;
+}
+
+/* Card Style */
+.card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Flex row */
+.flex-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Inputs */
+input, select {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+/* Buttons */
+button {
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #4e73df;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #2e59d9;
+}
+
+.success-btn {
+    background: #1cc88a;
+    color: white;
+}
+
+.success-btn:hover {
+    background: #17a673;
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.stat-box {
+    flex: 1;
+}
+
+.stat-box h2 {
+    margin: 0;
+    color: #4e73df;
+}
+
+/* Task List */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f8f9fc;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+}
+
+li:hover {
+    background: #e2e6f5;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Action Buttons inside list */
+li button {
+    margin-left: 5px;
+    padding: 6px 10px;
+    font-size: 12px;
+}
+
+li button:hover {
+    opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .stats {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app-wrapper">
+
+    <div class="container">
+
+        <header>
+            <h1>📝 Smart Task Manager</h1>
+            <p>Organize your work efficiently</p>
+        </header>
+
+        <!-- USER SECTION -->
+        <section class="card user-section">
+            <h3>User Access</h3>
+            <div class="flex-row">
+                <input id="userId" placeholder="Enter User ID">
+                <button class="primary-btn" onclick="loadTasks()">Load Tasks</button>
+            </div>
+        </section>
+
+        <!-- ADD TASK SECTION -->
+        <section class="card task-section">
+            <h3>Add New Task</h3>
+            <div class="flex-row">
+                <input id="taskInput" placeholder="Enter new task">
+                <select id="category">
+                    <option value="Work">Work</option>
+                    <option value="Personal">Personal</option>
+                    <option value="Urgent">Urgent</option>
+                </select>
+                <button class="success-btn" onclick="addTask()">Add</button>
+            </div>
+        </section>
+
+        <!-- STATS SECTION -->
+        <section class="card stats">
+            <div class="stat-box">
+                <h2 id="totalTasks">0</h2>
+                <p>Total Tasks</p>
+            </div>
+            <div class="stat-box">
+                <h2 id="completedTasks">0</h2>
+                <p>Completed</p>
+            </div>
+        </section>
+
+        <!-- TASK LIST -->
+        <section class="card">
+            <h3>Your Tasks</h3>
+            <ul id="taskList"></ul>
+        </section>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
